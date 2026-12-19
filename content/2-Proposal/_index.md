@@ -7,7 +7,7 @@ chapter: false
 # Project Proposal
 
 ## 1. Project Overview
-**Smart Campus Platform** is a comprehensive software system designed to modernize and digitize management task and check-in, check-out, leave requests for employees in at company. The project including automated facial recognition attendance (AI), Task & Attendance Management and Analytics Report, check in check out.
+**WorkHub Portal** is a comprehensive software system designed to modernize and digitize management task and check-in, check-out, leave requests for employees in at company. The project including automated facial recognition attendance (AI), Task & Attendance Management and Analytics Report, check in check out.
 > ![Project Overview](/aws-image/overview/overview1.png)
 Notably, the system is designed **100% Serverless on the AWS platform**, applying an Event-Driven architecture to ensure high scalability, low costs, and resilient operations.
 
@@ -81,7 +81,7 @@ The system is designed based on an **Event-Driven** architecture and utilizes ov
 ### 4.7. Core AWS Services Breakdown
 Below is a summary table of AWS services applied in the architecture diagram:
 
-| No. | AWS SERVICE | ROLE & TASK IN SMART CAMPUS | REASON FOR CHOICE & TECHNICAL BENEFITS |
+| No. | AWS SERVICE | ROLE & TASK IN WORKHUB PORTAL | REASON FOR CHOICE & TECHNICAL BENEFITS |
 | :---: | :--- | :--- | :--- |
 | 1 | **Amazon CloudFront** | Distributes React Frontend app from S3 Bucket to users. Acts as an anchor for AWS WAF. | Accelerates page load via Edge Location caching. Automatic HTTPS support, reduces bandwidth load. |
 | 2 | **AWS WAF** | Firewall protecting attendance, blocking non-office IPs. | Prevents remote attendance fraud, combats Web attacks and Spam requests. |
@@ -97,7 +97,7 @@ Below is a summary table of AWS services applied in the architecture diagram:
 | 12 | **AWS CodeBuild & CodePipeline** | Sets up CI/CD Pipeline to auto-build Frontend and package Lambda Backend. | Fully automated Continuous Deployment from source code. Ensures safety and consistency between releases. |
 
 ### 4.8. Architecture Assessment according to the 5 Pillars of AWS Well-Architected Framework
-The entire Smart Campus Platform architecture is designed to strictly adhere to the 5 Pillars of the AWS Well-Architected Framework:
+The entire WorkHub Portal architecture is designed to strictly adhere to the 5 Pillars of the AWS Well-Architected Framework:
 
 1. **Operational Excellence:** Manages the entire application lifecycle automatically using CI/CD scripts (CodeBuild/CodePipeline). Centralized monitoring of logs and event metrics via Amazon CloudWatch to detect bottlenecks early.
 2. **Security:** Enforces the Principle of Least Privilege via specific IAM Roles for each Lambda function. Hides sensitive attachments using S3 Pre-signed URLs, encrypts connections using CloudFront's HTTPS/TLS, and protects the API gateway with AWS WAF combined with Cognito JWT Authorizer.
@@ -132,7 +132,7 @@ To prove the optimization of Serverless, the estimate below is calculated **base
 | **Amazon Athena** | ~1GB Data Scanned by Athena query | $5.00/TB Scanned | **$0.05** |
 | **Amazon CloudWatch** | 1GB Ingestion Logs + 3 Custom Metrics | $0.57 / GB Logs | **$1.47** |
 | **AWS CodeBuild & CodePipeline** | ~100 build minutes (linux-small) + 1 Active Pipeline | $0.005 / min + $1.00/Pipeline | **$1.50** |
-| **TOTAL** | **Smart Campus Operation Cost (200 Users)** | | **~ $30.22 / month** |
+| **TOTAL** | **WorkHub Portal Operation Cost (200 Users)** | | **~ $30.22 / month** |
 
 ### 6.1. Cost Optimization Strategies
 Although the baseline operational cost is already very low, the system employs additional in-depth optimization strategies:
@@ -152,7 +152,7 @@ Although the baseline operational cost is already very low, the system employs a
 
 ## 8. Expected Outcomes
 
-Upon full deployment, the **Smart Campus** system is expected to achieve the following technical indicators and business objectives:
+Upon full deployment, the **WorkHub Portal** system is expected to achieve the following technical indicators and business objectives:
 
 **Technical KPIs:**
 - **Availability SLA:** Achieve at least **99.9%** stable uptime thanks to AWS's Serverless Multi-AZ infrastructure.

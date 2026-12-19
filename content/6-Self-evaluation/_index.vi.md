@@ -8,7 +8,7 @@ pre: " <b> </b> "
 
 Trong suốt thời gian thực tập tại **FCAJ (First Cloud AI Journey)** từ ngày **22/06/2026** đến **15/08/2026**, mình đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức lập trình vào môi trường thực tế trên nền tảng điện toán đám mây AWS.
 
-Trong dự án **Smart Campus Platform**, mình đảm nhiệm vai trò chính là **Backend Developer**. Nhiệm vụ cốt lõi của mình là thiết kế cơ sở dữ liệu NoSQL, phát triển các API bằng framework **FastAPI**, và đặc biệt là đưa ra các **giải pháp kỹ thuật (Solutions)** để xử lý các bài toán nghiệp vụ phức tạp. Cụ thể, mình đã trực tiếp đề xuất và thiết kế các luồng xử lý như: 
+Trong dự án **WorkHub Portal**, mình đảm nhiệm vai trò chính là **Backend Developer**. Nhiệm vụ cốt lõi của mình là thiết kế cơ sở dữ liệu NoSQL, phát triển các API bằng framework **FastAPI**, và đặc biệt là đưa ra các **giải pháp kỹ thuật (Solutions)** để xử lý các bài toán nghiệp vụ phức tạp. Cụ thể, mình đã trực tiếp đề xuất và thiết kế các luồng xử lý như: 
 - Giải quyết bài toán tải file báo cáo dung lượng lớn tránh quá tải API Gateway bằng giải pháp **Amazon S3 Presigned URL**.
 - Tối ưu hóa truy vấn dữ liệu điểm danh và công việc bằng kỹ thuật **Denormalization** và tạo Global Secondary Index (GSI) trên **Amazon DynamoDB**.
 - Bảo mật hệ thống với kiến trúc xác thực đa lớp, tích hợp **Amazon Cognito** kết hợp viết Middleware chặn và giải mã JWT Token (python-jose).
@@ -31,7 +31,7 @@ Về tác phong làm việc, mình luôn cố gắng hoàn thành nhiệm vụ �
 | 8 | **Hợp tác nhóm** | Phối hợp tốt với team Frontend và DevOps để tích hợp hệ thống. | ✅ | ☐ | ☐ |
 | 9 | **Ứng xử** | Luôn lắng nghe góp ý, giữ thái độ hòa nhã và chuyên nghiệp. | ✅ | ☐ | ☐ |
 | 10 | **Giải quyết vấn đề** | Phân tích bài toán logic tốt, biết cách xử lý lỗi hệ thống hiệu quả. | ☐ | ✅ | ☐ |
-| 11 | **Đóng góp** | Xây dựng thành công toàn bộ hệ thống Backend cho Smart Campus. | ✅ | ☐ | ☐ |
+| 11 | **Đóng góp** | Xây dựng thành công toàn bộ hệ thống Backend cho WorkHub Portal. | ✅ | ☐ | ☐ |
 | 12 | **Đánh giá chung** | Hoàn thành tốt mục tiêu thực tập, tích lũy nhiều kinh nghiệm thực tế. | ✅ | ☐ | ☐ |
 
 ### Cần cải thiện

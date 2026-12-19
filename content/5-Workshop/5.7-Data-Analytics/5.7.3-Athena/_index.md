@@ -41,4 +41,4 @@ SELECT * FROM "smart_campus_db"."<your_s3_table_name>"
 
 
 
-At this point, you have completely mastered the **Big Data (Data Pipeline)** flow in Smart Campus!
+At this point, you have completely mastered the **Big Data (Data Pipeline)** flow in WorkHub Portal!

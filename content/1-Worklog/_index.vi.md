@@ -11,7 +11,7 @@ hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh đ
 
 ## Tổng Quan Chương Trình Thực Tập
 
-Chương trình thực tập tại **FCAJ (First Cloud AI Journey)** kéo dài **8 tuần**, từ ngày **22/06/2026** đến **15/08/2026**. Trong suốt thời gian này, nhóm chúng em (gồm 4 thành viên) đã phối hợp xây dựng hoàn chỉnh dự án **Smart Campus Platform** — một hệ thống **quản lý công việc và điểm danh** cho doanh nghiệp theo kiến trúc **Serverless & Event-Driven** trên nền tảng AWS.
+Chương trình thực tập tại **FCAJ (First Cloud AI Journey)** kéo dài **8 tuần**, từ ngày **22/06/2026** đến **15/08/2026**. Trong suốt thời gian này, nhóm chúng em (gồm 4 thành viên) đã phối hợp xây dựng hoàn chỉnh dự án **WorkHub Portal** — một hệ thống **quản lý công việc và điểm danh** cho doanh nghiệp theo kiến trúc **Serverless & Event-Driven** trên nền tảng AWS.
 
 ## Kiến trúc Dự án & Phân công Công việc
 

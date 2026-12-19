@@ -7,11 +7,11 @@ pre: " <b> </b> "
 hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh điều hướng
 ---
 
-# Triển khai Hệ thống Smart Campus Platform (Serverless) trên AWS
+# Triển khai Hệ thống WorkHub Portal (Serverless) trên AWS
 
 #### Tổng quan
 
-**Smart Campus** là một nền tảng quản lý khuôn viên thông minh 100% Serverless, giải quyết bài toán điểm danh bằng khuôn mặt (AI) và tự động hóa các luồng công việc nhân sự với mức chi phí tối ưu nhất nhờ cơ chế Pay-As-You-Go.
+**WorkHub Portal** là một nền tảng quản lý doanh nghiệp 100% Serverless, giải quyết bài toán điểm danh bằng khuôn mặt (AI) và tự động hóa các luồng công việc nhân sự với mức chi phí tối ưu nhất nhờ cơ chế Pay-As-You-Go.
 
 Trong Workshop này, bạn sẽ được hướng dẫn triển khai từ đầu đến cuối (End-to-End) toàn bộ kiến trúc của hệ thống, học cách kết nối và cấu hình bảo mật cho hơn 15 dịch vụ AWS khác nhau, từ Frontend, API, Database, cho đến các luồng Event-Driven và Data Analytics.
 

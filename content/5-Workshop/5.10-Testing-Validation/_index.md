@@ -9,7 +9,7 @@ hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh đ
 
 ### Goal
 
-After completing all deployment steps from sections **5.3 to 5.9**, this section will guide you through **End-to-End testing** of the entire Smart Campus system — from calling APIs, validating storage results, monitoring logs/metrics, to cleaning up resources after completion.
+After completing all deployment steps from sections **5.3 to 5.9**, this section will guide you through **End-to-End testing** of the entire WorkHub Portal system — from calling APIs, validating storage results, monitoring logs/metrics, to cleaning up resources after completion.
 
 Each testing step has a **specific expected result**, helping you self-verify that the system is operating as designed.
 

@@ -9,7 +9,7 @@ hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh đ
 
 ### Goal
 
-This is the "heart" of the Smart Campus system. In this section, you will sequentially:
+This is the "heart" of the WorkHub Portal system. In this section, you will sequentially:
 1. Create a **Rekognition Collection** — a facial vector repository for AI recognition.
 2. Deploy **AWS Lambda** — the function that handles all business logic (receiving images, calling AI, saving to DynamoDB/S3, emitting Events).
 3. Create an **API Gateway** — the entry point receiving requests from the Frontend and routing them down to Lambda.

@@ -10,7 +10,7 @@ pre : " <b> 5.4.1. </b> "
 
 Amazon DynamoDB is chosen for its ultra-fast response speed (just a few milliseconds) and unlimited scalability (Serverless NoSQL), making it highly suitable for storing attendance data and user information.
 
-For the Smart Campus system to operate perfectly as designed by the Backend, the actual architecture requires up to **9 data tables (Tables)** on DynamoDB. Below is a summary table of the respective Partition Key and Global Secondary Index (GSI) configurations:
+For the WorkHub Portal system to operate perfectly as designed by the Backend, the actual architecture requires up to **9 data tables (Tables)** on DynamoDB. Below is a summary table of the respective Partition Key and Global Secondary Index (GSI) configurations:
 
 | Table Name | Partition Key (String Type) | GSI (Global Secondary Index) | Usage Purpose |
 | :--- | :--- | :--- | :--- |

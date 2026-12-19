@@ -8,7 +8,7 @@ pre: " <b>  </b> "
 
 During my internship at **FCAJ (First Cloud AI Journey)** from **June 22, 2026** to **August 15, 2026**, I had the opportunity to learn, practice, and apply my programming knowledge in a real-world environment on the AWS cloud platform.
 
-In the **Smart Campus Platform** project, my primary role was **Backend Developer**. My core responsibilities included designing the NoSQL database, developing APIs using the **FastAPI** framework, and particularly proposing **Technical Solutions** to handle complex business logic. Specifically, I directly proposed and designed workflows such as:
+In the **WorkHub Portal** project, my primary role was **Backend Developer**. My core responsibilities included designing the NoSQL database, developing APIs using the **FastAPI** framework, and particularly proposing **Technical Solutions** to handle complex business logic. Specifically, I directly proposed and designed workflows such as:
 - Solving the bottleneck of uploading large report files through API Gateway by using **Amazon S3 Presigned URL**.
 - Optimizing attendance and task data queries using **Denormalization** techniques and creating Global Secondary Indexes (GSI) on **Amazon DynamoDB**.
 - Securing the system with a multi-layered authentication architecture, integrating **Amazon Cognito** combined with writing Middleware to intercept and decode JWT Tokens (using python-jose).
@@ -31,7 +31,7 @@ To objectively reflect on my internship process, I would like to self-evaluate b
 | 8 | **Teamwork** | Coordinated well with Frontend and DevOps teams for system integration. | ✅ | ☐ | ☐ |
 | 9 | **Conduct** | Always listened to feedback, maintaining a polite and professional attitude. | ✅ | ☐ | ☐ |
 | 10 | **Problem Solving** | Good at analyzing logic problems and effectively handling system errors. | ☐ | ✅ | ☐ |
-| 11 | **Contribution** | Successfully built the entire Backend system for Smart Campus. | ✅ | ☐ | ☐ |
+| 11 | **Contribution** | Successfully built the entire Backend system for WorkHub Portal. | ✅ | ☐ | ☐ |
 | 12 | **Overall Evaluation** | Successfully completed internship goals, accumulated much practical experience. | ✅ | ☐ | ☐ |
 
 ### Areas for Improvement

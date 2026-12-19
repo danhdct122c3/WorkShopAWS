@@ -12,18 +12,18 @@ pre : " <b>  </b> "
 ### 1. Giới thiệu giải pháp (Use case)
 Trong bối cảnh chuyển đổi số giáo dục và doanh nghiệp, việc điểm danh thủ công (quẹt thẻ từ, vân tay) vẫn tồn tại nhiều hạn chế lớn (pain points): ùn tắc vào giờ cao điểm, tình trạng quên thẻ, hoặc gian lận check-in hộ. Các hệ thống máy chủ vật lý nội bộ thường lãng phí tài nguyên khi không có ai sử dụng vào ban đêm, nhưng lại quá tải vào khung giờ 8h00 sáng.
 
-**Smart Campus Platform** ra đời nhằm giải quyết triệt để vấn đề này bằng cách kết hợp trí tuệ nhân tạo nhận diện khuôn mặt (**Amazon Rekognition**) và kiến trúc **100% AWS Serverless**. Hệ thống không chỉ xử lý điểm danh siêu tốc mà còn đảm bảo bảo mật tuyệt đối, tự động hóa luồng thông báo và cung cấp giải pháp phân tích dữ liệu lớn (Big Data) với mức chi phí tối ưu nhất (Pay-as-you-go).
+**WorkHub Portal** ra đời nhằm giải quyết triệt để vấn đề này bằng cách kết hợp trí tuệ nhân tạo nhận diện khuôn mặt (**Amazon Rekognition**) và kiến trúc **100% AWS Serverless**. Hệ thống không chỉ xử lý điểm danh siêu tốc mà còn đảm bảo bảo mật tuyệt đối, tự động hóa luồng thông báo và cung cấp giải pháp phân tích dữ liệu lớn (Big Data) với mức chi phí tối ưu nhất (Pay-as-you-go).
 
 ---
 
 ### 2. Sơ đồ kiến trúc & Quy trình hoạt động
 
-> **Hình 1 - Sơ đồ Kiến trúc và luồng xử lý Smart Campus**
+> **Hình 1 - Sơ đồ Kiến trúc và luồng xử lý WorkHub Portal**
 > ![Architecture Overview](/aws-image/AwsArchitecture.drawio.png)
 
 
 
-Hệ thống Smart Campus được thiết kế theo kiến trúc Serverless 100% trên nền tảng AWS, áp dụng mô hình Event-Driven Architecture (Kiến trúc hướng sự kiện) nhằm đảm bảo hiệu năng cao, khả năng mở rộng tự động và tối ưu chi phí. Sơ đồ kiến trúc được chia thành các nhóm luồng nghiệp vụ chính như sau:
+Hệ thống WorkHub Portal được thiết kế theo kiến trúc Serverless 100% trên nền tảng AWS, áp dụng mô hình Event-Driven Architecture (Kiến trúc hướng sự kiện) nhằm đảm bảo hiệu năng cao, khả năng mở rộng tự động và tối ưu chi phí. Sơ đồ kiến trúc được chia thành các nhóm luồng nghiệp vụ chính như sau:
 
 #### Nhóm 0: CI/CD Pipeline (Triển khai Tự động)
 Hệ thống sử dụng bộ công cụ AWS Developer Tools để tự động hóa quá trình kiểm thử và triển khai mã nguồn mỗi khi có thay đổi.
@@ -98,7 +98,7 @@ Kết hợp sức mạnh phân tích dữ liệu lớn và truy xuất dữ li�
 
 ### 3. Các dịch vụ trong phạm vi  (In-Scope Services)
 
-| STT | DỊCH VỤ AWS | VAI TRÒ & NHIỆM VỤ TRONG SMART CAMPUS | LÝ DO LỰA CHỌN & LỢI ÍCH KỸ THUẬT |
+| STT | DỊCH VỤ AWS | VAI TRÒ & NHIỆM VỤ TRONG WORKHUB PORTAL | LÝ DO LỰA CHỌN & LỢI ÍCH KỸ THUẬT |
 | :---: | :--- | :--- | :--- |
 | 1 | **Amazon CloudFront** | Phân phối ứng dụng React Frontend từ S3 Bucket đến người dùng. Đóng vai trò mỏ neo cho AWS WAF. | Tăng tốc tải trang bằng caching ở các Edge Locations. Hỗ trợ HTTPS tự động, giảm tải băng thông. |
 | 2 | **AWS WAF** | Tường lửa bảo vệ điểm danh, chặn các IP không thuộc văn phòng. | Ngăn chặn gian lận điểm danh từ xa, chống các đợt tấn công Web và Spam request. |
@@ -126,7 +126,7 @@ Kết thúc chuỗi bài thực hành này, bạn sẽ dựng hoàn chỉnh mộ
 
 ### 5. Định hướng phát triển tương lai
 
-Mặc dù hệ thống Smart Campus đã hoàn thành các tính năng cốt lõi, nhóm vẫn xác định được nhiều hướng cải tiến tiềm năng để nâng cấp hệ thống lên tầm cao hơn trong tương lai:
+Mặc dù hệ thống WorkHub Portal đã hoàn thành các tính năng cốt lõi, nhóm vẫn xác định được nhiều hướng cải tiến tiềm năng để nâng cấp hệ thống lên tầm cao hơn trong tương lai:
 
 #### 5.1. Nâng cấp hệ thống AI & Nhận diện
 - **Liveness Detection (Anti-spoofing):** Tích hợp cơ chế chống giả mạo khuôn mặt bằng ảnh chụp hoặc video giả, đảm bảo độ chính xác tuyệt đối cho hệ thống điểm danh.

@@ -10,7 +10,7 @@ pre : " <b> 5.4.1. </b> "
 
 Amazon DynamoDB được chọn vì tốc độ phản hồi cực nhanh (chỉ vài mili-giây) và khả năng mở rộng không giới hạn (Serverless NoSQL), rất phù hợp để lưu trữ dữ liệu điểm danh và thông tin người dùng.
 
-Để hệ thống Smart Campus hoạt động hoàn chỉnh theo thiết kế của Backend, kiến trúc thực tế yêu cầu tới **9 bảng dữ liệu (Tables)** trên DynamoDB. Dưới đây là bảng tổng hợp các cấu hình Khóa phân vùng (Partition Key) và Khóa phụ (GSI) tương ứng:
+Để hệ thống WorkHub Portal hoạt động hoàn chỉnh theo thiết kế của Backend, kiến trúc thực tế yêu cầu tới **9 bảng dữ liệu (Tables)** trên DynamoDB. Dưới đây là bảng tổng hợp các cấu hình Khóa phân vùng (Partition Key) và Khóa phụ (GSI) tương ứng:
 
 | Tên bảng (Table Name) | Partition Key (Kiểu String) | GSI (Global Secondary Index) | Mục đích sử dụng |
 | :--- | :--- | :--- | :--- |

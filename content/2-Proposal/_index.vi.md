@@ -7,7 +7,7 @@ chapter: false
 # Bản đề xuất (Project Proposal)
 
 ## 1. Tổng quan dự án (Project Overview)
-**Smart Campus Platform** là một hệ thống phần mềm toàn diện nhằm hiện đại hóa và số hóa quy trình quản lý công việc và điểm danh. Dự án bao gồm tự động hóa điểm danh bằng khuôn mặt, quản lý công việc, điểm danh và thống kê công việc, điểm danh của nhân viên.
+**WorkHub Portal** là một hệ thống phần mềm toàn diện nhằm hiện đại hóa và số hóa quy trình quản lý công việc và điểm danh. Dự án bao gồm tự động hóa điểm danh bằng khuôn mặt, quản lý công việc, điểm danh và thống kê công việc, điểm danh của nhân viên.
 
 Đặc biệt, hệ thống được thiết kế **100% Serverless trên nền tảng AWS**, áp dụng kiến trúc Event-Driven  để đảm bảo tính mở rộng cao, chi phí thấp và khả năng vận hành bền bỉ.
 > ![Project Overview](/aws-image/overview/overview1.png)
@@ -82,7 +82,7 @@ Hệ thống được thiết kế dựa trên kiến trúc **Event-Driven ** v�
 ### 4.7. Bảng Liệt Kê Các Dịch Vụ AWS Cốt Lõi
 Dưới đây là bảng tổng hợp các dịch vụ AWS được ứng dụng trong sơ đồ kiến trúc:
 
-| STT | DỊCH VỤ AWS | VAI TRÒ & NHIỆM VỤ TRONG SMART CAMPUS | LÝ DO LỰA CHỌN & LỢI ÍCH KỸ THUẬT |
+| STT | DỊCH VỤ AWS | VAI TRÒ & NHIỆM VỤ TRONG WORKHUB PORTAL | LÝ DO LỰA CHỌN & LỢI ÍCH KỸ THUẬT |
 | :---: | :--- | :--- | :--- |
 | 1 | **Amazon CloudFront** | Phân phối ứng dụng React Frontend từ S3 Bucket đến người dùng. Đóng vai trò mỏ neo cho AWS WAF. | Tăng tốc tải trang bằng caching ở các Edge Locations. Hỗ trợ HTTPS tự động, giảm tải băng thông. |
 | 2 | **AWS WAF** | Tường lửa bảo vệ điểm danh, chặn các IP không thuộc văn phòng. | Ngăn chặn gian lận điểm danh từ xa, chống các đợt tấn công Web và Spam request. |
@@ -98,7 +98,7 @@ Dưới đây là bảng tổng hợp các dịch vụ AWS được ứng dụng
 | 12 | **AWS CodeBuild & CodePipeline** | Thiết lập CI/CD Pipeline tự động build Frontend và đóng gói Lambda Backend. | Triển khai liên tục (Continuous Deployment) một cách hoàn toàn tự động từ source code. Đảm bảo an toàn và nhất quán giữa các lần release. |
 
 ### 4.8. Đánh giá Kiến trúc theo 5 Trụ cột AWS Well-Architected Framework
-Toàn bộ kiến trúc của Smart Campus Platform được thiết kế tuân thủ nghiêm ngặt 5 trụ cột (Pillars) của AWS Well-Architected Framework:
+Toàn bộ kiến trúc của WorkHub Portal được thiết kế tuân thủ nghiêm ngặt 5 trụ cột (Pillars) của AWS Well-Architected Framework:
 
 1. **Operational Excellence (Vận hành xuất sắc):** Quản lý toàn bộ vòng đời ứng dụng tự động bằng kịch bản CI/CD (CodeBuild/CodePipeline). Giám sát tập trung log và các luồng sự kiện (event metrics) qua Amazon CloudWatch để phát hiện sớm điểm nghẽn.
 2. **Security (Bảo mật):** Thực thi nguyên tắc Đặc quyền tối thiểu (Least Privilege) qua các IAM Roles cụ thể cho từng hàm Lambda. Ẩn tài liệu đính kèm nhạy cảm bằng S3 Pre-signed URL, mã hóa kết nối bằng HTTPS/TLS của CloudFront, và bảo vệ cổng API bằng AWS WAF kết hợp Cognito JWT Authorizer.
@@ -133,7 +133,7 @@ Dự toán ngân sách được tính dựa trên quy mô vận hành thực t�
 | **Amazon Athena** | ~1GB Data Scanned by Athena query | $5.00/TB Scanned | **$0.05** |
 | **Amazon CloudWatch** | 1GB Ingestion Logs + 3 Custom Metrics | $0.57 / GB Logs | **$1.47** |
 | **AWS CodeBuild & CodePipeline** | ~100 phút build (linux-small) + 1 Active Pipeline | $0.005 / phút + $1.00/Pipeline | **$1.50** |
-| **TỔNG CỘNG** | **Chi phí vận hành mô hình Smart Campus (200 Users)** | | **~ $30.22 / tháng** |
+| **TỔNG CỘNG** | **Chi phí vận hành mô hình WorkHub Portal (200 Users)** | | **~ $30.22 / tháng** |
 
 ### 6.1. Chiến Lược Tối Ưu Chi Phí
 Mặc dù chi phí vận hành cơ bản đã rất thấp, hệ thống vẫn áp dụng thêm các chiến lược tối ưu chuyên sâu:
@@ -152,7 +152,7 @@ Mặc dù chi phí vận hành cơ bản đã rất thấp, hệ thống vẫn �
 
 ## 8. Kết Quả Kỳ Vọng (Expected Outcomes)
 
-Sau khi hoàn thành triển khai, hệ thống **Smart Campus** dự kiến đạt được các chỉ số kỹ thuật và mục tiêu kinh doanh sau:
+Sau khi hoàn thành triển khai, hệ thống **WorkHub Portal** dự kiến đạt được các chỉ số kỹ thuật và mục tiêu kinh doanh sau:
 
 **Chỉ Số Kỹ Thuật (Technical KPIs):**
 - **Độ sẵn sàng (Availability SLA):** Đạt tối thiểu **99.9%** thời gian hoạt động ổn định nhờ hạ tầng Multi-AZ Serverless của AWS.

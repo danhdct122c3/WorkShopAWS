@@ -16,7 +16,7 @@ Analyze business requirements. Design the NoSQL Entity Relationship Diagram (ERD
 
 | Day | Task Description | Start Date | End Date | References |
 |---|---|---|---|---|
-| Mon | - Discuss and Brainstorm final project ideas.<br>- Finalize topic: Smart Campus Platform. | 29/06/2026 | 29/06/2026 | |
+| Mon | - Discuss and Brainstorm final project ideas.<br>- Finalize topic: WorkHub Portal. | 29/06/2026 | 29/06/2026 | |
 | Tue | - Analyze practical business requirements.<br>- Identify main features (Face Attendance, Task Management...). | 30/06/2026 | 30/06/2026 | |
 | Wed | - List AWS services to be used for each module.<br>- Assign roles to each team member. | 01/07/2026 | 01/07/2026 | |
 | Thu | - Design overall Architecture Diagram.<br>- Map out the Data flow. | 02/07/2026 | 02/07/2026 | draw.io |

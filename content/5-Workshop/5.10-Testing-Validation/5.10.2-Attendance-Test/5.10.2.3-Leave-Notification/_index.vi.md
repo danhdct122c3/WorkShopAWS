@@ -72,4 +72,4 @@ Bài kiểm thử này tập trung vào tính năng đăng ký nghỉ phép trê
 > ![Trung tâm Thông báo](/aws-image/testendtoend/test22.png)
 > **Kết quả mong đợi:** Đơn chuyển sang trạng thái Đã duyệt.
 > **Kiểm thử Hệ thống Thông báo (Notification Center):** 
-> Hệ thống Smart Campus được thiết kế để tự động gửi thông báo cho rất nhiều sự kiện khác nhau (như khi được giao việc, công việc trễ hạn deadline, cập nhật tiến độ, hay các thay đổi về đơn nghỉ phép/WFH). 
+> Hệ thống WorkHub Portal được thiết kế để tự động gửi thông báo cho rất nhiều sự kiện khác nhau (như khi được giao việc, công việc trễ hạn deadline, cập nhật tiến độ, hay các thay đổi về đơn nghỉ phép/WFH). 

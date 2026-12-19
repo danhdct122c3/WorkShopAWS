@@ -69,7 +69,7 @@ To check the strictness of the Backend system:
 
 
 > **System-wide Notification Test:** 
-> The Smart Campus system is designed to automatically generate notifications for various events (e.g., new task assignments, missed deadlines, task progress updates, and leave/WFH request changes).
+> The WorkHub Portal system is designed to automatically generate notifications for various events (e.g., new task assignments, missed deadlines, task progress updates, and leave/WFH request changes).
 > By accessing the **Thông báo (Notifications)** screen, you can verify this flow: the list will display all updates and activities related to your account.
 > ![Notification Center](/aws-image/testendtoend/test22.png)
 > **Expected Result:** The request changes to the Approved state.

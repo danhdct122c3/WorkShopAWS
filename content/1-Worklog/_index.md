@@ -11,7 +11,7 @@ hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh đ
 
 ## Internship Program Overview
 
-The internship program at **FCAJ (First Cloud AI Journey)** lasted for **8 weeks**, from **June 22, 2026** to **August 15, 2026**. During this time, our team (consisting of 4 members) collaborated to build the **Smart Campus Platform** — a comprehensive **task management and attendance** system for enterprises, using a **Serverless & Event-Driven** architecture on AWS.
+The internship program at **FCAJ (First Cloud AI Journey)** lasted for **8 weeks**, from **June 22, 2026** to **August 15, 2026**. During this time, our team (consisting of 4 members) collaborated to build the **WorkHub Portal** — a comprehensive **task management and attendance** system for enterprises, using a **Serverless & Event-Driven** architecture on AWS.
 
 ## Architecture & Work Breakdown
 

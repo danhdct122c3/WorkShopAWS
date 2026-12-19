@@ -31,4 +31,4 @@ Trong bài toán này, hệ thống cần gửi Email thông báo điểm danh t
 2. Sau khi click, trình duyệt sẽ báo xác nhận thành công. Quay lại màn hình SES Identity, bạn sẽ thấy trạng thái chuyển sang **Verified** màu xanh lá.
 > ![Trạng thái Verified](/aws-image/setupSES/ses-5.png)
 
-Vậy là xong! Chúng ta đã có một địa chỉ Email hợp lệ để hệ thống Smart Campus dùng làm "địa chỉ nhận thông báo" (hoặc gửi thông báo). Bước tiếp theo, chúng ta sẽ cấu hình **Amazon SNS** để thiết lập kênh phát sóng gửi nội dung vào Email này.
+Vậy là xong! Chúng ta đã có một địa chỉ Email hợp lệ để hệ thống WorkHub Portal dùng làm "địa chỉ nhận thông báo" (hoặc gửi thông báo). Bước tiếp theo, chúng ta sẽ cấu hình **Amazon SNS** để thiết lập kênh phát sóng gửi nội dung vào Email này.

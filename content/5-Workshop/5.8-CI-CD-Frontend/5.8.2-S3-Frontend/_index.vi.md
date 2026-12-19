@@ -51,5 +51,5 @@ Amazon S3 có một tính năng vô cùng lợi hại là **Static Website Hosti
 Quay lại tab **Properties**, cuộn xuống phần **Static website hosting** ở dưới cùng. Click vào đường link **Bucket website endpoint**.
 > ![Static website endpoint](/aws-image/setupS3frontend/s39.png)
 
-Chờ trình duyệt tải, bạn sẽ thấy giao diện Frontend Smart Campus hiện ra thành công! Ứng dụng của bạn đã chính thức chạy tĩnh trên Amazon S3.
-> ![Giao diện Smart Campus](/aws-image/setupS3frontend/s40.png)
+Chờ trình duyệt tải, bạn sẽ thấy giao diện Frontend WorkHub Portal hiện ra thành công! Ứng dụng của bạn đã chính thức chạy tĩnh trên Amazon S3.
+> ![Giao diện WorkHub Portal](/aws-image/setupS3frontend/s40.png)

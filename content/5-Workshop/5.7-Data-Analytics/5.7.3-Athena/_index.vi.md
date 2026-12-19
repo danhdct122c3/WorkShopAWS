@@ -41,4 +41,4 @@ SELECT * FROM "smart_campus_db"."<tên_bảng_s3_của_bạn>"
 
 
 
-Đến đây, bạn đã làm chủ hoàn toàn luồng **Dữ liệu lớn (Data Pipeline)** trong Smart Campus!
+Đến đây, bạn đã làm chủ hoàn toàn luồng **Dữ liệu lớn (Data Pipeline)** trong WorkHub Portal!

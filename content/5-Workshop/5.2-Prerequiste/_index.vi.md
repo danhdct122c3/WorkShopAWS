@@ -9,7 +9,7 @@ hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh đ
 
 #### 5.2. Chuẩn bị tài nguyên
 
-Để bắt đầu triển khai hệ thống **Smart Campus Platform**, bạn cần chuẩn bị các công cụ và tài nguyên cơ bản trên môi trường AWS.
+Để bắt đầu triển khai hệ thống **WorkHub Portal**, bạn cần chuẩn bị các công cụ và tài nguyên cơ bản trên môi trường AWS.
 
 ### 1. Tài khoản AWS (AWS Account)
 - Bạn cần một tài khoản AWS với quyền quản trị viên (`AdministratorAccess`).
@@ -314,7 +314,7 @@ Mặc dù bạn có thể cấu hình toàn bộ hệ thống bằng giao diện
 - **Git:** Cần thiết để push source code lên kho lưu trữ và tích hợp với AWS CodePipeline sau này.
 
 ### 4. Source Code dự án
-Vui lòng clone (tải về) mã nguồn chuẩn của dự án Smart Campus về máy tính cá nhân của bạn để sử dụng cho các bước tiếp theo:
+Vui lòng clone (tải về) mã nguồn chuẩn của dự án WorkHub Portal về máy tính cá nhân của bạn để sử dụng cho các bước tiếp theo:
 
 ```bash
 git clone https://github.com/danhdct122c3/WorkShopAWS.git

@@ -15,7 +15,7 @@ vi_data = {
     },
     2: {
         "days": [
-            "- Cập nhật yêu cầu đồ án Smart Campus, xác định các nhóm user và use-case.<br>- Bắt đầu phân tích bài toán Backend và định hình các dịch vụ AWS cần thiết.",
+            "- Cập nhật yêu cầu đồ án WorkHub Portal, xác định các nhóm user và use-case.<br>- Bắt đầu phân tích bài toán Backend và định hình các dịch vụ AWS cần thiết.",
             "- Thiết kế kiến trúc tổng thể hệ thống theo hướng Event-Driven Serverless.<br>- Định nghĩa 8 luồng nghiệp vụ cốt lõi (Auth, Face, Attendance, Notification, v.v.).",
             "- Khởi tạo dự án theo cấu trúc Monorepo, cài đặt môi trường Python 3.11+.<br>- Xây dựng tài liệu kiến trúc Backend chi tiết và thống nhất stack công nghệ.",
             "- Khởi tạo thủ công 5 bảng cơ sở dữ liệu trên DynamoDB qua AWS Console.<br>- Thiết lập S3 Bucket và Amazon Rekognition Collection cho xử lý hình ảnh.",
@@ -98,7 +98,7 @@ en_data = {
     },
     2: {
         "days": [
-            "- Update Smart Campus requirements, identify user groups and use-cases.<br>- Begin Backend system analysis and determine required AWS services.",
+            "- Update WorkHub Portal requirements, identify user groups and use-cases.<br>- Begin Backend system analysis and determine required AWS services.",
             "- Design overall system architecture following Event-Driven Serverless approach.<br>- Define 8 core business workflows (Auth, Face, Attendance, Notification, etc.).",
             "- Initialize project using Monorepo structure, setup Python 3.11+ environment.<br>- Build detailed Backend architecture document and standardize tech stack.",
             "- Manually provision 5 database tables on DynamoDB via AWS Console.<br>- Setup S3 Bucket and Amazon Rekognition Collection for image processing.",

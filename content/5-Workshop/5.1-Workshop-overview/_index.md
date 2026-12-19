@@ -12,16 +12,16 @@ pre : " <b></b> "
 ### 1. Solution Introduction (Use case)
 In the context of digital transformation in education and enterprise, manual attendance (swiping magnetic cards, fingerprints) still presents major pain points: congestion during peak hours, forgotten cards, or proxy check-ins. Internal physical server systems often waste resources when no one is using them at night, but become overloaded during the 8:00 AM timeframe.
 
-**Smart Campus Platform** was created to completely solve this problem by combining facial recognition artificial intelligence (**Amazon Rekognition**) and a **100% AWS Serverless** architecture. The system not only processes attendance at lightning speed but also ensures absolute security, automates notification workflows, and provides a Big Data analytics solution at the most optimal cost (Pay-as-you-go).
+**WorkHub Portal** was created to completely solve this problem by combining facial recognition artificial intelligence (**Amazon Rekognition**) and a **100% AWS Serverless** architecture. The system not only processes attendance at lightning speed but also ensures absolute security, automates notification workflows, and provides a Big Data analytics solution at the most optimal cost (Pay-as-you-go).
 
 ---
 
 ### 2. Architecture Diagram & Workflow
 
-> **Figure 1 - Smart Campus Architecture and Processing Flow**
+> **Figure 1 - WorkHub Portal Architecture and Processing Flow**
 > ![Architecture Overview](/aws-image/AwsArchitecture.drawio.png)
 
-The Smart Campus system is designed with a 100% Serverless architecture on the AWS platform, applying an Event-Driven Architecture model to ensure high performance, auto-scalability, and cost optimization. The architecture diagram is divided into the following main business flow groups:
+The WorkHub Portal system is designed with a 100% Serverless architecture on the AWS platform, applying an Event-Driven Architecture model to ensure high performance, auto-scalability, and cost optimization. The architecture diagram is divided into the following main business flow groups:
 
 #### Group 0: CI/CD Pipeline (Automated Deployment)
 The system uses the AWS Developer Tools suite to automate the process of testing and deploying source code whenever there are changes.
@@ -96,7 +96,7 @@ Combines the power of Big Data analytics and real-time data retrieval.
 
 ### 3. In-Scope Services
 
-| No. | AWS SERVICE | ROLE & TASK IN SMART CAMPUS | REASON FOR CHOICE & TECHNICAL BENEFITS |
+| No. | AWS SERVICE | ROLE & TASK IN WORKHUB PORTAL | REASON FOR CHOICE & TECHNICAL BENEFITS |
 | :---: | :--- | :--- | :--- |
 | 1 | **Amazon CloudFront** | Distributes React Frontend app from S3 Bucket to users. Acts as an anchor for AWS WAF. | Accelerates page load via Edge Location caching. Automatic HTTPS support, reduces bandwidth load. |
 | 2 | **AWS WAF** | Firewall protecting attendance, blocking non-office IPs. | Prevents remote attendance fraud, combats Web attacks and Spam requests. |
@@ -124,7 +124,7 @@ By the end of this practical series, you will have fully built an enterprise pla
 
 ### 5. Future Development Directions
 
-Although the Smart Campus system has completed its core features, the team has identified several potential improvement directions to upgrade the system to a higher level in the future:
+Although the WorkHub Portal system has completed its core features, the team has identified several potential improvement directions to upgrade the system to a higher level in the future:
 
 #### 5.1. Upgrade AI & Recognition System
 - **Liveness Detection (Anti-spoofing):** Integrate an anti-spoofing mechanism using photos or fake videos, ensuring absolute accuracy for the attendance system.

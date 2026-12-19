@@ -9,7 +9,7 @@ hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh đ
 
 ### Mục tiêu (Goal)
 
-Đến thời điểm hiện tại, Back-end API (Serverless) của Smart Campus đã hoạt động trơn tru. Bây giờ là lúc chúng ta đưa Giao diện người dùng (Front-end) lên Cloud, đồng thời thiết lập luồng tích hợp và triển khai liên tục (CI/CD) cho cả Frontend và Backend để tự động hóa hoàn toàn vòng đời phát triển phần mềm.
+Đến thời điểm hiện tại, Back-end API (Serverless) của WorkHub Portal đã hoạt động trơn tru. Bây giờ là lúc chúng ta đưa Giao diện người dùng (Front-end) lên Cloud, đồng thời thiết lập luồng tích hợp và triển khai liên tục (CI/CD) cho cả Frontend và Backend để tự động hóa hoàn toàn vòng đời phát triển phần mềm.
 
 Trong chương này chúng ta sẽ thực hiện:
 1. **Tự động hóa CI/CD cho Backend với AWS CodePipeline:** Thiết lập luồng tự động build và deploy hạ tầng serverless mỗi khi có code mới.

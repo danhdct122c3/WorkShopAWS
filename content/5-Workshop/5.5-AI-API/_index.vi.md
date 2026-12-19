@@ -9,7 +9,7 @@ hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh đ
 
 ### Mục tiêu (Goal)
 
-Đây là "trái tim" của hệ thống Smart Campus. Trong phần này, bạn sẽ lần lượt:
+Đây là "trái tim" của hệ thống WorkHub Portal. Trong phần này, bạn sẽ lần lượt:
 1. Tạo **Rekognition Collection** — kho lưu trữ vector khuôn mặt cho AI nhận diện.
 2. Triển khai **AWS Lambda** — hàm xử lý toàn bộ logic nghiệp vụ (nhận ảnh, gọi AI, lưu DynamoDB/S3, bắn Event).
 3. Tạo **API Gateway** — điểm tiếp nhận request từ Frontend, chuyển hướng xuống Lambda.

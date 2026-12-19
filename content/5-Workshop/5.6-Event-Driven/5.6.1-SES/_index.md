@@ -31,4 +31,4 @@ In this scenario, the system needs to send a successful attendance notification 
 2. After clicking, the browser will report successful confirmation. Returning to the SES Identity screen, you will see the status change to a green **Verified**.
 > ![Verified Status](/aws-image/setupSES/ses-5.png)
 
-That's it! We have a valid Email address for the Smart Campus system to use as a "notification receiving address" (or sending address). Next, we will configure **Amazon SNS** to set up a broadcast channel to push content to this Email.
+That's it! We have a valid Email address for the WorkHub Portal system to use as a "notification receiving address" (or sending address). Next, we will configure **Amazon SNS** to set up a broadcast channel to push content to this Email.

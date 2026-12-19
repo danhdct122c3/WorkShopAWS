@@ -9,7 +9,7 @@ hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh đ
 
 ### Goal
 
-In this section, we will build the first line of defense for user authentication for the entire Smart Campus system. Instead of manually coding password encryption logic and generating complex Tokens, we will fully delegate this to **Amazon Cognito**.
+In this section, we will build the first line of defense for user authentication for the entire WorkHub Portal system. Instead of manually coding password encryption logic and generating complex Tokens, we will fully delegate this to **Amazon Cognito**.
 
 > [!NOTE]
 > **AWS WAF** (protecting the API from unauthorized external access) will be configured in **section 5.5.4** — after the API Gateway and Lambda have been created, because WAF requires the API Gateway Invoke URL to operate.

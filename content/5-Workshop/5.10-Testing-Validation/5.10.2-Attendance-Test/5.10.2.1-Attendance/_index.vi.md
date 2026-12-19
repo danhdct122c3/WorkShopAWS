@@ -14,7 +14,7 @@ pre : " <b> 5.10.2.1. </b> "
 
 **Bước 1: Khôi phục mật khẩu bằng Face ID**
 
-Trong hệ thống Smart Campus, nếu bạn quên mật khẩu, thay vì dùng Email OTP, hệ thống sử dụng Amazon Rekognition để xác thực khuôn mặt của bạn.
+Trong hệ thống WorkHub Portal, nếu bạn quên mật khẩu, thay vì dùng Email OTP, hệ thống sử dụng Amazon Rekognition để xác thực khuôn mặt của bạn.
 
 1. Mở trang web Frontend của bạn
 2. Tại màn hình Đăng nhập, bấm vào nút **Quên mật khẩu?**.

@@ -176,4 +176,4 @@ aws rekognition delete-collection --collection-id smart-campus-faces --region ap
 
 ### ✅ Check Completion
 
-After finishing deletion, go to **AWS Cost Explorer** or **Billing Dashboard** to confirm that no resources are running and incurring costs. Congratulations on completing the entire **Smart Campus Platform on AWS** Workshop! 🎉
+After finishing deletion, go to **AWS Cost Explorer** or **Billing Dashboard** to confirm that no resources are running and incurring costs. Congratulations on completing the entire **WorkHub Portal on AWS** Workshop! 🎉

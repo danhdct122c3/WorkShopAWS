@@ -17,7 +17,7 @@ Phân tích yêu cầu bài toán. Thiết kế mô hình dữ liệu (ERD) NoSQ
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| 2 | - Cập nhật yêu cầu đồ án Smart Campus, xác định các nhóm user và use-case.<br>- Bắt đầu phân tích bài toán Backend và định hình các dịch vụ AWS cần thiết. | 29/06/2026 | 29/06/2026 | https://docs.aws.amazon.com/ |
+| 2 | - Cập nhật yêu cầu đồ án WorkHub Portal, xác định các nhóm user và use-case.<br>- Bắt đầu phân tích bài toán Backend và định hình các dịch vụ AWS cần thiết. | 29/06/2026 | 29/06/2026 | https://docs.aws.amazon.com/ |
 | 3 | - Thiết kế kiến trúc tổng thể hệ thống theo hướng Event-Driven Serverless.<br>- Định nghĩa 8 luồng nghiệp vụ cốt lõi (Auth, Face, Attendance, Notification, v.v.). | 30/06/2026 | 30/06/2026 | https://cloudjourney.awsstudygroup.com/ |
 | 4 | - Khởi tạo dự án theo cấu trúc Monorepo, cài đặt môi trường Python 3.11+.<br>- Xây dựng tài liệu kiến trúc Backend chi tiết và thống nhất stack công nghệ. | 01/07/2026 | 01/07/2026 | https://docs.aws.amazon.com/ |
 | 5 | - Khởi tạo thủ công 5 bảng cơ sở dữ liệu trên DynamoDB qua AWS Console.<br>- Thiết lập S3 Bucket và Amazon Rekognition Collection cho xử lý hình ảnh. | 02/07/2026 | 02/07/2026 | https://cloudjourney.awsstudygroup.com/ |

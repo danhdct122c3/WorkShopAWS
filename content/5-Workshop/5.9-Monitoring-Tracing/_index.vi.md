@@ -9,7 +9,7 @@ hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh đ
 
 ### Mục tiêu (Goal)
 
-Để đảm bảo hệ thống Smart Campus luôn hoạt động ổn định và sẵn sàng đáp ứng khi có sự cố, chúng ta cần các công cụ để theo dõi sức khỏe của hệ thống, xem log lỗi và đo lường hiệu năng.
+Để đảm bảo hệ thống WorkHub Portal luôn hoạt động ổn định và sẵn sàng đáp ứng khi có sự cố, chúng ta cần các công cụ để theo dõi sức khỏe của hệ thống, xem log lỗi và đo lường hiệu năng.
 
 - **Amazon CloudWatch:** Đóng vai trò là trung tâm giám sát. Nó sẽ thu thập Log (nhật ký hoạt động) từ Lambda, API Gateway và EventBridge. Đồng thời cung cấp các Metric (chỉ số) và Alarm (cảnh báo) khi có bất thường (Ví dụ: số lượng lỗi tăng vọt).
 - **AWS X-Ray:** Một công cụ Trace cực kỳ mạnh mẽ cho kiến trúc Serverless. X-Ray sẽ vẽ ra một bản đồ kết nối trực quan giữa các dịch vụ (Client -> API Gateway -> Lambda -> DynamoDB) và chỉ cho bạn thấy chính xác nút thắt cổ chai (bottleneck) đang nằm ở đâu, mất bao nhiêu mili-giây ở từng chặng.

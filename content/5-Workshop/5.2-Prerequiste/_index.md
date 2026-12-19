@@ -9,7 +9,7 @@ hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh đ
 
 #### 5.2. Prerequisites
 
-To begin deploying the **Smart Campus Platform**, you need to prepare some basic tools and resources on the AWS environment.
+To begin deploying the **WorkHub Portal**, you need to prepare some basic tools and resources on the AWS environment.
 
 ### 1. AWS Account
 - You need an AWS account with administrator privileges (`AdministratorAccess`).
@@ -314,7 +314,7 @@ Although you can configure the entire system using the UI (AWS Console), install
 - **Git:** Necessary to push source code to the repository and integrate with AWS CodePipeline later.
 
 ### 4. Project Source Code
-Please clone (download) the standard source code of the Smart Campus project to your personal computer to use for the next steps:
+Please clone (download) the standard source code of the WorkHub Portal project to your personal computer to use for the next steps:
 
 ```bash
 git clone https://github.com/danhdct122c3/WorkShopAWS.git

@@ -9,7 +9,7 @@ hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh đ
 
 ### Mục tiêu
 
-Sau khi đã hoàn thành toàn bộ các bước triển khai từ mục **5.3 đến 5.9**, phần này sẽ hướng dẫn bạn **kiểm thử End-to-End** toàn hệ thống Smart Campus — từ việc gọi API, xác thực kết quả lưu trữ, theo dõi log/metric, đến việc dọn dẹp tài nguyên sau khi hoàn thành.
+Sau khi đã hoàn thành toàn bộ các bước triển khai từ mục **5.3 đến 5.9**, phần này sẽ hướng dẫn bạn **kiểm thử End-to-End** toàn hệ thống WorkHub Portal — từ việc gọi API, xác thực kết quả lưu trữ, theo dõi log/metric, đến việc dọn dẹp tài nguyên sau khi hoàn thành.
 
 Mỗi bước kiểm thử đều có **kết quả mong đợi cụ thể**, giúp bạn tự xác nhận hệ thống đang hoạt động đúng thiết kế.
 

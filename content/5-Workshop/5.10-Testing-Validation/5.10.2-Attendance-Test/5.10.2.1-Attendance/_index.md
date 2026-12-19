@@ -14,7 +14,7 @@ This is the core business flow of the system: Registering a face to Rekognition,
 
 **Step 1: Face ID Password Reset**
 
-In the Smart Campus system, if you forget your password, instead of using Email OTP, the system uses Amazon Rekognition to authenticate your face.
+In the WorkHub Portal system, if you forget your password, instead of using Email OTP, the system uses Amazon Rekognition to authenticate your face.
 
 1. Open your Frontend website 
 2. On the Login screen, click the **Quên mật khẩu? (Forgot Password?)** button.

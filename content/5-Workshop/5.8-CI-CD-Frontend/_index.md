@@ -9,7 +9,7 @@ hidden: true       # <-- Thêm dòng này để ẩn khỏi sidebar và thanh đ
 
 ### Goal
 
-Up to this point, the Back-end API (Serverless) of Smart Campus is operating smoothly. Now is the time to put the User Interface (Front-end) on the Cloud, while establishing a continuous integration and deployment (CI/CD) pipeline for both Frontend and Backend to fully automate the software development lifecycle.
+Up to this point, the Back-end API (Serverless) of WorkHub Portal is operating smoothly. Now is the time to put the User Interface (Front-end) on the Cloud, while establishing a continuous integration and deployment (CI/CD) pipeline for both Frontend and Backend to fully automate the software development lifecycle.
 
 In this chapter we will perform:
 1. **CI/CD Automation for Backend with AWS CodePipeline:** Set up an automated flow to build and deploy serverless infrastructure whenever there is new code.

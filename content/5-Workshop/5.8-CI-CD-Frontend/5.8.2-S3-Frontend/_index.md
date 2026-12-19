@@ -51,5 +51,5 @@ Amazon S3 has an extremely powerful feature which is **Static Website Hosting**.
 Return to the **Properties** tab, scroll down to the **Static website hosting** section at the bottom. Click on the **Bucket website endpoint** link.
 > ![Static website endpoint](/aws-image/setupS3frontend/s39.png)
 
-Wait for the browser to load, and you will see the Smart Campus Frontend interface successfully appear! Your application is officially running statically on Amazon S3.
-> ![Smart Campus Interface](/aws-image/setupS3frontend/s40.png)
+Wait for the browser to load, and you will see the WorkHub Portal Frontend interface successfully appear! Your application is officially running statically on Amazon S3.
+> ![WorkHub Portal Interface](/aws-image/setupS3frontend/s40.png)
